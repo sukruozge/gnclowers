@@ -1,9 +1,15 @@
 {
   "shop": {
     "rating": 5,
-    "count": 77
+    "count": 78
   },
   "reviews": [
+    {
+      "rating": 5,
+      "text": "LOVED IT!!! It’s a\r\nSo adorable and what. Gift!",
+      "language": "en",
+      "date": "2026-11-28"
+    },
     {
       "rating": 5,
       "text": "toujours pas reçu",
