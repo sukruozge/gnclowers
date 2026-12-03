@@ -1,9 +1,27 @@
 {
   "shop": {
     "rating": 5,
-    "count": 78
+    "count": 81
   },
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Wow, great quality and arrived quickly!",
+      "language": "en",
+      "date": "2026-12-02"
+    },
+    {
+      "rating": 5,
+      "text": "The best of the best",
+      "language": "en",
+      "date": "2026-12-02"
+    },
+    {
+      "rating": 5,
+      "text": "The best of the best",
+      "language": "en",
+      "date": "2026-12-02"
+    },
     {
       "rating": 5,
       "text": "LOVED IT!!! It’s a\r\nSo adorable and what. Gift!",
