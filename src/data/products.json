@@ -1,9 +1,29 @@
 {
-  "lastSync": "2026-12-08T14:11:34.360Z",
+  "lastSync": "2026-12-09T16:20:54.068Z",
   "shopId": "65409401",
   "shopName": "aselovers",
   "total": 243,
   "products": [
+    {
+      "id": "4552145899",
+      "title_en": "United States Express Shipping",
+      "title_tr": "Amerika Birleşik Devletleri’ne Ekspres Kargo",
+      "description_en": "If you forgot to choose express shipping when placing your order from our Aselovers shop, you can purchase this option to pay the difference in shipping cost. Your order will then be shipped with our Express Shipping service to the United States.",
+      "description_tr": "Aselovers mağazamızdan sipariş verirken ekspres kargo seçeneğini seçmeyi unuttuysanız, bu seçeneği satın alarak kargo ücretindeki farkı ödeyebilirsiniz. Siparişiniz daha sonra Ekspres Kargo hizmetimizle Amerika Birleşik Devletleri’ne gönderilecektir.",
+      "price": 1125,
+      "currency": "TRY",
+      "image": "https://i.etsystatic.com/65409401/r/il/d70bbf/8403408009/il_570xN.8403408009_9izr.jpg",
+      "images": [
+        "https://i.etsystatic.com/65409401/r/il/d70bbf/8403408009/il_570xN.8403408009_9izr.jpg",
+        "https://i.etsystatic.com/65409401/r/il/bd7a6c/8404237523/il_570xN.8404237523_1n8n.jpg",
+        "https://i.etsystatic.com/65409401/r/il/a4603d/8356351244/il_570xN.8356351244_9w6x.jpg"
+      ],
+      "url": "https://www.etsy.com/listing/4552145899/united-states-express-shipping",
+      "category": "amigurumi",
+      "tags": [],
+      "isNew": true,
+      "isActive": false
+    },
     {
       "id": "4551491101",
       "title_en": "Crochet Halloween Decor Set, Garland Placemats Coasters Pumpkin Centerpiece, Luxury Gift Box",
@@ -15221,26 +15241,6 @@
           "price": 4996
         }
       ]
-    },
-    {
-      "id": "4552145899",
-      "title_en": "United States Express Shipping",
-      "title_tr": "Amerika Birleşik Devletleri’ne Ekspres Kargo",
-      "description_en": "If you forgot to choose express shipping when placing your order from our Aselovers shop, you can purchase this option to pay the difference in shipping cost. Your order will then be shipped with our Express Shipping service to the United States.",
-      "description_tr": "Aselovers mağazamızdan sipariş verirken ekspres kargo seçeneğini seçmeyi unuttuysanız, bu seçeneği satın alarak kargo ücretindeki farkı ödeyebilirsiniz. Siparişiniz daha sonra Ekspres Kargo hizmetimizle Amerika Birleşik Devletleri’ne gönderilecektir.",
-      "price": 1125,
-      "currency": "TRY",
-      "image": "https://i.etsystatic.com/65409401/r/il/d70bbf/8403408009/il_570xN.8403408009_9izr.jpg",
-      "images": [
-        "https://i.etsystatic.com/65409401/r/il/d70bbf/8403408009/il_570xN.8403408009_9izr.jpg",
-        "https://i.etsystatic.com/65409401/r/il/bd7a6c/8404237523/il_570xN.8404237523_1n8n.jpg",
-        "https://i.etsystatic.com/65409401/r/il/a4603d/8356351244/il_570xN.8356351244_9w6x.jpg"
-      ],
-      "url": "https://www.etsy.com/listing/4552145899/united-states-express-shipping",
-      "category": "amigurumi",
-      "tags": [],
-      "isNew": true,
-      "isActive": false
     },
     {
       "id": "4624874788",
