@@ -1,9 +1,15 @@
 {
   "shop": {
     "rating": 5,
-    "count": 82
+    "count": 83
   },
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Thanks for making such cute fun ornaments for my daughter",
+      "language": "en",
+      "date": "2026-12-10"
+    },
     {
       "rating": 5,
       "text": "Amazing gift crafted for my niece - she loves it!",
