@@ -1,9 +1,15 @@
 {
   "shop": {
     "rating": 5,
-    "count": 83
+    "count": 84
   },
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Daughter absolutely loved! Looks so adorable as an accent to nursery room curtains!",
+      "language": "en",
+      "date": "2026-12-19"
+    },
     {
       "rating": 5,
       "text": "Thanks for making such cute fun ornaments for my daughter",
