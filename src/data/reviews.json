@@ -1,9 +1,15 @@
 {
   "shop": {
     "rating": 5,
-    "count": 84
+    "count": 85
   },
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Oh this doll was something else - she’s so beautiful my nieces have all asked me for it in my will lol 😂 so beautiful - couldn’t recommend more.",
+      "language": "en",
+      "date": "2026-12-20"
+    },
     {
       "rating": 5,
       "text": "Daughter absolutely loved! Looks so adorable as an accent to nursery room curtains!",
